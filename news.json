@@ -1,19 +1,35 @@
 {
   "latest": {
-    "version": "0.4.7",
-    "date": "2026-11-27",
+    "version": "0.4.8",
+    "date": "2026-11-29",
     "notes": [
-      "Dinoctor for Mac is now signed and checked by Apple, so it opens with no warning."
+      "Updated some cards."
     ],
     "mac": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.7/Dinoctor-mac.dmg",
-      "sha256": "5c76c0fdfc88399831e52aeedfa134a5e7d361db1bc1e97ab436665371fec9a9"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.8/Dinoctor-mac.dmg",
+      "sha256": "0542225bdea263edd7283861e9d53d6ace6d8120678e942afd1eb52201e390a2"
     },
     "win": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.7/Dinoctor-windows.exe",
-      "sha256": "44d376e8ccc1f49f7baa97b9b2a8088912725b571d8c3d0e8cf04365bf730aa4"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.8/Dinoctor-windows.exe",
+      "sha256": "0e1ba704bf81bfb7cb5038d32f4133e13b759473b4bb5231cf5ae06d53e52547"
     }
   },
-  "notices": [],
-  "signature": "jZXoclXe857qva5QcQx335b7ZoGwsINjm8k0MlnswmwljAQuSB4TLKzyN009GKsZMMmcKzpHnei7/xYZD4TCBg=="
+  "notices": [
+    {
+      "id": "win-update-help-048",
+      "platforms": [
+        "win"
+      ],
+      "before": "0.4.8",
+      "until": "2027-01-31",
+      "title": "Updating on Windows",
+      "body": "If Dinoctor asks to update again after you install the update, download the newest Dinoctor from dinoctor.com and run it. It installs over this one, and your projects stay safe.",
+      "link": {
+        "url": "https://dinoctor.com/?from=update-notice",
+        "text": "Open dinoctor.com"
+      },
+      "button": "Got it"
+    }
+  ],
+  "signature": "9SwK0SFvLZZzhtr66DzgrgDbj87pZlhL+6eUowRGO6m+2zyqvdTBqdgZyF3wkqZcPBYbMjaOFXS1cgDEWU2+Dg=="
 }
