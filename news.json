@@ -1,17 +1,17 @@
 {
   "latest": {
-    "version": "0.4.9",
-    "date": "2026-12-03",
+    "version": "0.4.10",
+    "date": "2026-12-05",
     "notes": [
-      "Smoother exports, an empty start for new projects, and adding your own videos is easier."
+      "Your own videos now show in every style and import more reliably, and exports are steadier on Windows."
     ],
     "mac": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.9/Dinoctor-mac.dmg",
-      "sha256": "17f2692c6c48521f4997091584aede84228942d6fc4b420e58f733726f1d0dce"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.10/Dinoctor-mac.dmg",
+      "sha256": "7ac9130e8490d0aedeeb0fa91822ef686947e8ae26e87e5424f983040cdfc19b"
     },
     "win": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.9/Dinoctor-windows.exe",
-      "sha256": "36bb14514949455f6c54bbae82e006c26524cd3de324b3b945de95de0680f001"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.10/Dinoctor-windows.exe",
+      "sha256": "2397c01ddd1c2c81de3617909269020019fa85ab14bd580782f7dd78cb17dd9d"
     }
   },
   "notices": [
@@ -31,5 +31,5 @@
       "button": "Got it"
     }
   ],
-  "signature": "8EAfDm20vId4kjOkHhmFF7fWkCGhbDmR5EB0yQQq4AaZP1jTC99yAgh3CtOOOtcvhcOrLTgpPBT6gf9+AHABDg=="
+  "signature": "Cc/mYM6Tw/iMqQoTqErHAb413bopxkciqj62pAyER4PTZz6netQinNtazzPrw60zETzz8SoGrHtRazUTwCIrDA=="
 }
