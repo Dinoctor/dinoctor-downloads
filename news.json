@@ -1,17 +1,31 @@
 {
   "latest": {
-    "version": "0.4.10",
-    "date": "2026-12-05",
+    "version": "0.4.11",
+    "date": "2026-12-06",
     "notes": [
-      "Your own videos now show in every style and import more reliably, and exports are steadier on Windows."
+      "Auto captions for the whole video, a simpler Export window, and steadier exports on Windows."
     ],
     "mac": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.10/Dinoctor-mac.dmg",
-      "sha256": "7ac9130e8490d0aedeeb0fa91822ef686947e8ae26e87e5424f983040cdfc19b"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-mac.dmg",
+      "sha256": "242eee9137bca805f0a7cd456c117e785732ba7687099dd25cc55452366a47d1"
     },
     "win": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.10/Dinoctor-windows.exe",
-      "sha256": "2397c01ddd1c2c81de3617909269020019fa85ab14bd580782f7dd78cb17dd9d"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-windows.exe",
+      "sha256": "0354da3bd83373be94dadf06ac713544a5cbbf5366b8328dffc1a6693fcb2b47"
+    },
+    "linux": {
+      "appimage": {
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-linux-x86_64.AppImage",
+        "sha256": "dd80e60e5ba029e060a9c6cb750a1ef0a4bffe743733b5285d497aae80003233"
+      },
+      "deb": {
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-linux-amd64.deb",
+        "sha256": "4112c3b6b694bf9226919a05e98f2feec3d70d57e0291cfc56c9c0d2138907ba"
+      },
+      "rpm": {
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-linux-x86_64.rpm",
+        "sha256": "eefb241cdc79e596c1e3b1c65fb1bcbda819576e24284afe8d0157822b766d4e"
+      }
     }
   },
   "notices": [
@@ -31,5 +45,5 @@
       "button": "Got it"
     }
   ],
-  "signature": "Cc/mYM6Tw/iMqQoTqErHAb413bopxkciqj62pAyER4PTZz6netQinNtazzPrw60zETzz8SoGrHtRazUTwCIrDA=="
+  "signature": "Y1jYSg4N/gpVmEP6VCxmLA6h17/rb/mbaXramHjPX1mJkQ8pog2KPbYQbfrEtzf6hGLHNbj2NOVg2x9dwBAjCw=="
 }
