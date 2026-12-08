@@ -1,34 +1,45 @@
 {
   "latest": {
-    "version": "0.4.11",
-    "date": "2026-12-06",
+    "version": "0.4.12",
+    "date": "2026-12-08",
     "notes": [
-      "Auto captions for the whole video, a simpler Export window, and steadier exports on Windows."
+      "Export as GIF, reversed and trimmed clips that play the right part, and Windows exports that no longer download anything first."
     ],
     "mac": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-mac.dmg",
-      "sha256": "242eee9137bca805f0a7cd456c117e785732ba7687099dd25cc55452366a47d1"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.12/Dinoctor-mac.dmg",
+      "sha256": "85118ce993ccd98a98e2de887608803273a9c9e0257858add23db01db39f5d6a"
     },
     "win": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-windows.exe",
-      "sha256": "0354da3bd83373be94dadf06ac713544a5cbbf5366b8328dffc1a6693fcb2b47"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.12/Dinoctor-windows.exe",
+      "sha256": "35c4ccd9a4aeddd17f2abeb26b5f35e2441b91ed59699f426b6848e930060bd7"
     },
     "linux": {
       "appimage": {
-        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-linux-x86_64.AppImage",
-        "sha256": "dd80e60e5ba029e060a9c6cb750a1ef0a4bffe743733b5285d497aae80003233"
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.12/Dinoctor-linux-x86_64.AppImage",
+        "sha256": "019e56db4958fe8923cd3572a6f86bdaaf7d3ab180736d8526c8e2a3c7326d40"
       },
       "deb": {
-        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-linux-amd64.deb",
-        "sha256": "4112c3b6b694bf9226919a05e98f2feec3d70d57e0291cfc56c9c0d2138907ba"
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.12/Dinoctor-linux-amd64.deb",
+        "sha256": "a4e38d8e3475be957321004cec1b758321260eceb11b3106ec04d3d62c3136a1"
       },
       "rpm": {
-        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.11/Dinoctor-linux-x86_64.rpm",
-        "sha256": "eefb241cdc79e596c1e3b1c65fb1bcbda819576e24284afe8d0157822b766d4e"
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.4.12/Dinoctor-linux-x86_64.rpm",
+        "sha256": "0c97d80a0fbcb37785a166e1f57ac8f28f493e47b6d77303b349ead42556fbcc"
       }
     }
   },
   "notices": [
+    {
+      "id": "win-export-fix-0412",
+      "platforms": [
+        "win"
+      ],
+      "before": "0.4.12",
+      "until": "2027-02-28",
+      "title": "Important update for Windows",
+      "body": "0.4.12 fixes failed exports. Please update before your next export.",
+      "button": "Got it"
+    },
     {
       "id": "win-update-help-048",
       "platforms": [
@@ -45,5 +56,5 @@
       "button": "Got it"
     }
   ],
-  "signature": "Y1jYSg4N/gpVmEP6VCxmLA6h17/rb/mbaXramHjPX1mJkQ8pog2KPbYQbfrEtzf6hGLHNbj2NOVg2x9dwBAjCw=="
+  "signature": "RD/lEfkPUxkovpOpcBlvZhXPyKT5TNNgoCtzY2112NCXGbWdM95Hqyi1sd1e3oc9L6RsB6DYmHVRXqJ8f2S9DA=="
 }
