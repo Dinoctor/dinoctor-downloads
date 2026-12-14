@@ -1,36 +1,37 @@
 {
   "latest": {
-    "version": "0.5.1",
-    "date": "2026-12-12",
+    "version": "0.6.0",
+    "date": "2026-12-14",
     "notes": [
-      "Smoother exports and a round of fixes from your reports."
+      "Speed control for every shot, freeze frames and steadier exports."
     ],
     "mac": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.5.1/Dinoctor-mac.dmg",
-      "sha256": "5bb6fe5a565917d37ff05ca8fc74ee09210f6d1fd7cb0c3d0d6fd9557888ff8a"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.6.0/Dinoctor-mac.dmg",
+      "sha256": "5491d12cac6a6607d30beca7504566953bb19e474d671e16da6bf82ae69982ef"
     },
     "macIntel": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.5.1/Dinoctor-mac-intel.dmg",
-      "sha256": "a2a4cf53e17cb29435055e61b5e3920cda8721ec91ba8683376b80f3c8fa7142"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.6.0/Dinoctor-mac-intel.dmg",
+      "sha256": "1c143f97aa81c6e0c39817bdb86d57c05f49f52616eff0a9d4d2ed00aec2aa37"
     },
     "win": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.5.1/Dinoctor-windows.exe",
-      "sha256": "15db19e7f09e8b83252fdc54fb3e468a562c7fe71f251270f5bb5d384d4cf87d"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.6.0/Dinoctor-windows.exe",
+      "sha256": "fcc3651896d889e45a98fa29b24e728d829755975c2ed10391d295800dc2c487"
     },
     "linux": {
       "appimage": {
-        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.5.1/Dinoctor-linux-x86_64.AppImage",
-        "sha256": "09ebbda0cb4e6578b1fc67de2bba5ca42dc89e45f6002f21ea4b2bd0af5759d8"
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.6.0/Dinoctor-linux-x86_64.AppImage",
+        "sha256": "5d43b0fd00e3a30279f6d9e1716e4801100dd0e4f274b6460032848beb5b031e"
       },
       "deb": {
-        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.5.1/Dinoctor-linux-amd64.deb",
-        "sha256": "242fb2ff8dcee4cb0a2d0c608549696f50f6dbc137054bd38ba2f6c8ba750452"
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.6.0/Dinoctor-linux-amd64.deb",
+        "sha256": "5e1c83b42afb7bfeb3673d032ff70a244e24d05ee50c7c8e3c99a56b65bbd4fc"
       },
       "rpm": {
-        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.5.1/Dinoctor-linux-x86_64.rpm",
-        "sha256": "b3317d889a7f1901a846f536fae18d942bda4358c4a3c23d9f0bb867cb5d2cbb"
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v0.6.0/Dinoctor-linux-x86_64.rpm",
+        "sha256": "dc744594ffef6ffca98b91c749d3da7c38357e77fdfc07e39966b57dd6156849"
       }
-    }
+    },
+    "signedAt": 1797266075449
   },
   "notices": [
     {
@@ -60,5 +61,5 @@
       "button": "Got it"
     }
   ],
-  "signature": "iFW+VbCuwM2PoXHqmXkvT53JLfjx/waTA95MUAeXy64vaWN8zIDTrt1SfQVaFQBvT6a2KC7fqyZ5kAZ2733RCg=="
+  "signature": "4nCs3ZuqEmmy+KaEzgdD4yzR8Ib0Gwj9c2FpSamckc85RI1/GG8otg9oupwrRlV40RY/T65rq06Ub/8V5hX/CA=="
 }
