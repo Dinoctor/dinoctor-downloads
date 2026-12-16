@@ -1,15 +1,12 @@
 # Dinoctor downloads
 
-The installers for Dinoctor, a video maker for faceless creators. This project holds only the installers, no source code.
+The installers for Dinoctor, a video maker for faceless creators. This project holds the installers. Every release lists the SHA-256 of each file in SHA256.txt so you can check your download.
 
 Get the latest version from [Releases](https://github.com/Dinoctor/dinoctor-downloads/releases/latest).
 
-- **Mac:** Apple chip (M1 or newer), macOS 12 or newer.
-- **Windows:** Windows 10 or 11, 64-bit.
-
-This is a beta. It isn't signed yet, so the first time you open it:
-- **Mac:** System Settings, Privacy & Security, Open Anyway.
-- **Windows:** on "Windows protected your PC", click More info, then Run anyway.
+- **Mac:** Apple chip (M1 or newer) or Intel, macOS 12 or newer. Signed and notarized by Apple, so it opens with no warning.
+- **Windows:** Windows 10 or 11, 64-bit. The [Microsoft Store version](https://apps.microsoft.com/detail/9PCZ58LW49N3) is signed by Microsoft and installs with no warning. The direct download isn't code-signed yet: on "Windows protected your PC", click More info, then Run anyway.
+- **Linux:** 64-bit AppImage, .deb and .rpm.
 
 ## Use Dinoctor from Claude, Claude Code or Cursor (MCP)
 
