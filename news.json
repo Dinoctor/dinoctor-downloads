@@ -1,37 +1,37 @@
 {
   "latest": {
-    "version": "1.0.0",
-    "date": "2026-12-26",
+    "version": "1.0.1",
+    "date": "2026-12-30",
     "notes": [
-      "Dinoctor 1.0: the new Anime style, a faster and steadier editor, and Dinoctor Pro. Your earlier styles are now in the \"Old\" tab, all free."
+      "Square and portrait thumbnails, a search box in Media, and fixes across the editor."
     ],
     "mac": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.0/Dinoctor-mac.dmg",
-      "sha256": "6479ab84d09f7e9d899e481ced0d11f3b3d90b121d790d528e0df6405b866fab"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.1/Dinoctor-mac.dmg",
+      "sha256": "dd3552b5e249488c4a6534b7de99e7ba60381c4cd10f880a84efb0deef4b7714"
     },
     "macIntel": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.0/Dinoctor-mac-intel.dmg",
-      "sha256": "0f66c56a693fce8d56c07b88badb178696f5b0393cd8d20117b5bf26d2d4312f"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.1/Dinoctor-mac-intel.dmg",
+      "sha256": "b2daf8403e6662a537dbbc045bfae9c11abc0ae356c125118f7fa68dd3d72ff7"
     },
     "win": {
-      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.0/Dinoctor-windows.exe",
-      "sha256": "2133515fef42b2eb7620aa92910caefd7370d8e0f141fe53ccc031e24ef23918"
+      "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.1/Dinoctor-windows.exe",
+      "sha256": "85d271c66d8acc6a5b5602449767c4898ce83e99a4f16ecf87f55e103b31ebe3"
     },
     "linux": {
       "appimage": {
-        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.0/Dinoctor-linux-x86_64.AppImage",
-        "sha256": "355d0895a1f733d05ae2548f9d9211e7ed88abb322c8641f24229e086b3ded60"
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.1/Dinoctor-linux-x86_64.AppImage",
+        "sha256": "f2170640ede1f19667c7842e55da334dd0efa371f79716e99462c66665bb5d36"
       },
       "deb": {
-        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.0/Dinoctor-linux-amd64.deb",
-        "sha256": "9bb8c0e7ab85d9315fcf0791016896feb95f1d6f56a65f0074efadc6355e478f"
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.1/Dinoctor-linux-amd64.deb",
+        "sha256": "cd59cd034a02d8cb0fd933bb0de6b50fd5361a7b73426a361b8206700e56fc34"
       },
       "rpm": {
-        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.0/Dinoctor-linux-x86_64.rpm",
-        "sha256": "96c7569f7edffda360e5822b71a0662e908aff0f911eb6aaa176b5da80d4659e"
+        "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.0.1/Dinoctor-linux-x86_64.rpm",
+        "sha256": "641279256716de936ea245026a31f2ee87d77ea6f3b49ef7136f9ae78943c75f"
       }
     },
-    "signedAt": 1798241353755
+    "signedAt": 1798574521125
   },
   "notices": [
     {
@@ -61,5 +61,5 @@
       "button": "Got it"
     }
   ],
-  "signature": "fQk+UcTXs5rIjsX5ui1elFOtk9wMvkEOZjVtuR94ff7IkHQiKp4c1AtXWiy9vqetMOOCCEogcJyzxz4iE37GBA=="
+  "signature": "PRAPljNSs8fjil4/bNuWYbCcXmrSB3pdMsbmad4+9u5laGw6LlAxMJkvPD4Xtw+mVj1LxHF0fMi55buh/+JiBw=="
 }
