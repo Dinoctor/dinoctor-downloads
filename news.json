@@ -3,7 +3,11 @@
     "version": "1.1.0",
     "date": "2027-01-01",
     "notes": [
-      "Sound and Script gets a cleaner timeline, export length now follows your sound, and fixes across the editor."
+      "A big update: Sound and Script and Export got a deep fix.",
+      "Sound timeline: sounds stay on their own line when you drag them, cut from either edge, names on every clip, the time ruler always on top.",
+      "Music: your songs play at their real volume, with a slider to lower them under the voice.",
+      "Export: the video ends with its last picture or sound, and sound-only export is much faster.",
+      "Also: size down to 0%, see-through pictures in Blank 3D and Anime, clearer export and caption messages."
     ],
     "mac": {
       "url": "https://github.com/Dinoctor/dinoctor-downloads/releases/download/v1.1.0/Dinoctor-mac.dmg",
@@ -31,9 +35,17 @@
         "sha256": "5da1463f9614341321fdef042184f6a1d5e70fe9c5dbdccf31106cb37c98bfbf"
       }
     },
-    "signedAt": 1798802456456
+    "signedAt": 1798805855343
   },
   "notices": [
+    {
+      "id": "new-year-2027",
+      "until": "2027-01-10",
+      "title": "Happy New Year from Dinoctor",
+      "image": "https://raw.githubusercontent.com/Dinoctor/dinoctor-downloads/main/new-year-2027.png",
+      "body": "Thank you for making videos with Dinoctor this year. Here's to a great 2027.",
+      "button": "Happy New Year"
+    },
     {
       "id": "win-export-fix-0412",
       "platforms": [
@@ -61,5 +73,5 @@
       "button": "Got it"
     }
   ],
-  "signature": "45++y3G4UDhJo9OeUCNzVvhkXQduVtG4i6fXGzMLsi3BEvv+jyW/+GICr8p+O3ZOJDiki18MD7zqZ4E3eI+CCg=="
+  "signature": "EcH1+wlsqRfxJ4fLz36QfqpNTowl5PqZpn6cPX/0ncMJtH0dx+Y9J2cU7DCvQQtNhsUnr59Pa0+Z1hDdKL3xAg=="
 }
